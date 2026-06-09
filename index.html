@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game JavaScript</title>
+</head>
+<body>
+
+<h1>Belajar JavaScript</h1>
+
+<script>
+function myGame() {
+
+    // Input nama pemain
+    let nama = prompt("Masukkan Nama Anda");
+
+    // Sapaan
+    alert("Selamat Datang " + nama);
+
+    // Variabel skor
+    let score = 0;
+
+    while (true) {
+
+        let lanjut = confirm("Lanjutkan Bermain Game " + nama + "?");
+
+        if (lanjut == true) {
+
+            // Soal pertama
+            let quest1 = prompt("2 + 2 = ?");
+
+            if (quest1 == "4") {
+                alert("Jawaban Benar!");
+                score += 10;
+            } else {
+                alert("Jawaban Salah, " + nama + " dikeluarkan dari permainan");
+                break;
+            }
+
+            // Soal kedua
+            let quest2 = prompt("9 * 12 = ?");
+
+            if (quest2 == "108") {
+                alert("Jawaban Benar!");
+                score += 10;
+
+                // Menampilkan skor akhir
+                alert("Selamat " + nama + ", kamu menang!\nScore Akhir: " + score);
+
+            } else {
+                alert("Jawaban Salah, " + nama + " dikeluarkan dari permainan");
+            }
+
+            break;
+
+        } else {
+
+            alert("Kamu berhenti bermain");
+            break;
+        }
+    }
+}
+</script>
+
+<button onclick="myGame()">Mulai Main</button>
+
+</body>
+</html>
